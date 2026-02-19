@@ -49,6 +49,6 @@ list.is_empty();
 ## Building
 
 ```bash
-g++ -std=c++17 -I include src/*.cpp -o run
-./run
+g++ -std=c++17 -I include src/artist.cpp src/artistList.cpp src/parse_csv.cpp src/main.cpp -o run
+./run < spotify_daily_charts_artists.csv
 ```

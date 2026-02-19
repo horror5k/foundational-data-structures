@@ -46,7 +46,7 @@ All values are clamped to [0, 300].
 ## Building
 
 ```bash
-g++ -std=c++17 -I include src/Object.cpp src/Character.cpp src/Weapon.cpp src/Player.cpp src/NPC.cpp src/GameEngine.cpp demo/main.cpp -o run
+g++ -std=c++17 -I include src/Object.cpp src/Character.cpp src/Weapon.cpp src/Player.cpp src/NPC.cpp src/GameEngine.cpp src/main.cpp -o run
 ./run
 ```
 

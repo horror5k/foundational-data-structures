@@ -1,9 +1,7 @@
-// must complete parse_csv function for code to work properly with .csv files
 #include <artistList.hpp>
 #include <istream>
 #include <iostream>
 
-// helper function provided to parse genres WITH square brackets
 static void parse_genres(std::istream & file, std::string genres[Artist::max_genres]) {
     std::string temp;
 
@@ -27,7 +25,6 @@ static void parse_genres(std::istream & file, std::string genres[Artist::max_gen
     }
 }
 
-// parse_csv needs to be written by the students
 ArtistList parse_csv(std::istream& file) {
     ArtistList list;
 
